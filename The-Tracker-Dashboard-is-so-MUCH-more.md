@@ -24,7 +24,7 @@ What started as a tracker quickly became a project management tool<br>
 
 **Suggestion:** Modify the prompt add skills i.e. to multitask etc
 
-<img width="400" height="249" alt="image" src="https://github.com/user-attachments/assets/f20b5266-1559-4115-9b7d-3b410a1fcddf" /><br>
+<img width="400" height="249" alt="image" src="https://github.com/user-attachments/assets/f20b5266-1559-4115-9b7d-3b410a1fcddf" />
 
 # Sample Dashboards 
 |Design Sample | Code Sample|
