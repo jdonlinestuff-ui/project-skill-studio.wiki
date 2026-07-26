@@ -15,7 +15,8 @@ Actions was developed to help you quickly review every decision you may have mis
 * (+) give more context, ask more, do, something, give feedback, … endless ideas</p>
 
 What started as a tracker quickly became a project management tool<br>
-* Use it yourself or in a workshop with the team to assign roles to tasks, prioritise, add general feedback on the task </p
+* Use it yourself or in a workshop with the team to assign roles to tasks, prioritise, add general feedback on the task 
+
 **NOTE:** <br>
 * None of these buttons do anything by themselves. 
 * Tapping them only marks your choice inside the dashboard.
