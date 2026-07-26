@@ -7,8 +7,13 @@ Just describe your project and ask for a skill studio:
 
 It will interview you (short selection prompts, not an essay), propose a roster for your confirmation, then build and package the suite.
 
-### Samples
-<img width="336" height="40" alt="image" src="https://github.com/user-attachments/assets/48d3bbe4-8947-43bf-821e-1d131bc29f28" />
+## Your new Skills
+<img width="700" height="55" alt="image" src="https://github.com/user-attachments/assets/0a909371-a94b-4925-afec-3953c3bf0f2c" />
+
+<img width="700" height="211" alt="image" src="https://github.com/user-attachments/assets/3c6dca05-3b00-4455-8223-9c3e33bcefb5" />
+
+### How to use project-skill-studio
+
 
 >How to use project-skill-studio
 > It builds a new skill suite from scratch for a project that doesn't have one yet.
