@@ -15,7 +15,8 @@
 <img width="400" height="249" alt="image" src="https://github.com/user-attachments/assets/f20b5266-1559-4115-9b7d-3b410a1fcddf" /><br>
 
 # Sample Dashboards 
-
+|Design Sample | Code Sample|
+|:---:   |:---:   |
 |<img width="500" height="297" alt="image" src="https://github.com/user-attachments/assets/e5c30bdf-5968-4cc6-ace0-021710b85d0f" />|<img width="499" height="266" alt="image" src="https://github.com/user-attachments/assets/8ef849f8-af49-438e-b698-aa95f492827f" />|
 |<img width="500" height="339" alt="image" src="https://github.com/user-attachments/assets/8d2da748-d397-4c5e-b07f-83afea743425" />|<img width="499" height="330" alt="image" src="https://github.com/user-attachments/assets/50a8940b-c93e-47fa-8a40-d883af0ae2b0" />|
 |<img width="500" height="292" alt="image" src="https://github.com/user-attachments/assets/4e447e9a-1eb3-4219-af37-1323dfaffc45" />|<img width="501" height="319" alt="image" src="https://github.com/user-attachments/assets/1a0dd7a3-ba74-4a49-9f27-41a44e5c8dea" />|
