@@ -17,7 +17,8 @@ Actions was developed to help you quickly review every decision you may have mis
 What started as a tracker quickly became a project management tool<br>
 * Use it yourself or in a workshop with the team to assign roles to tasks, prioritise, add general feedback on the task </p
 >**NOTE:** None of these buttons do anything by themselves. Tapping them only marks your choice inside the dashboard - CLAUDE can't see any of it.<br> **CREATE PROMPT** is the bridge: It turns your taps into a plain-language message, you paste that into chat, for Claude to act on it, update the tracker, and re-render.<br>
->**NOTE:** You can modify the prompt add skills i.e. to multitask etc.
+
+**Suggestion:** Modify the prompt add skills i.e. to multitask etc
 
 <img width="400" height="249" alt="image" src="https://github.com/user-attachments/assets/f20b5266-1559-4115-9b7d-3b410a1fcddf" /><br>
 
