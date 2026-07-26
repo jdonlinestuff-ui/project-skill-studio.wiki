@@ -1,6 +1,11 @@
 ## Using the Tracker Dashboard
 **Track how many skills you created during your project by simply doing what you do !!!**<br>
-> **/project-skill-studio** [genrate my Project tracker dashboard]
+> **In your project chat** <br>
+>>[update canon] [refresh canon backup]  & ... address any issues like duplicate and stale files
+
+>**Generate yoour tracker dashboard**
+>> **/project-skill-studio** [genrate my Project tracker dashboard]<br>
+>> **/project-skill-studio** [refresh tracker data]
 <img width="700" height="55" alt="image" src="https://github.com/user-attachments/assets/0a909371-a94b-4925-afec-3953c3bf0f2c" />
 
 <img width="700" height="211" alt="image" src="https://github.com/user-attachments/assets/3c6dca05-3b00-4455-8223-9c3e33bcefb5" />
