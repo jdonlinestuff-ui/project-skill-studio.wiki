@@ -23,9 +23,9 @@ It will interview you (short selection prompts, not an essay), propose a roster 
 >>designs a skill list: one canon skill, one build skill per delivery line, plus studio-ops skills (tracker, QA-equivalent, evidence-gate equivalent) <br>
 >>before building anything, so you can adjust scope.
 > 4. It builds and packages 
->>SKILL.md files authored (.skill packages created, presented with Save buttons (same as the CRA skills), <br>
+>>**SKILL.md** files authored (.skill packages created, presented with Save buttons (same as the CRA skills), <br>
 >>plus the tracking scaffolding: <br>
->>SESSION_STATE.md, and PROJECT_TRACKER.json, <br>
+>>**SESSION_STATE.md**, and **PROJECT_TRACKER.json**, <br>
 >> also a decision log, and a dashboard on request.
 > 5. You install 
 >>tap Save on each presented skill, same mechanism as always
