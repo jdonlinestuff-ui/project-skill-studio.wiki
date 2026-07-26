@@ -1,5 +1,6 @@
 ## Using the Tracker Dashboard
-**Track how many skills you created during your project by simply doing what you do !!!**
+**Track how many skills you created during your project by simply doing what you do !!!**<br>
+> **/project-skill-studio** [genrate my Project tracker dashboard]
 <img width="700" height="55" alt="image" src="https://github.com/user-attachments/assets/0a909371-a94b-4925-afec-3953c3bf0f2c" />
 
 <img width="700" height="211" alt="image" src="https://github.com/user-attachments/assets/3c6dca05-3b00-4455-8223-9c3e33bcefb5" />
