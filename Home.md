@@ -1,6 +1,6 @@
 # Welcome to the project-skill-studio (Claud Skills) 
 
-**You did all the hard work - and it all sit in your project - but you will need to repeat it all again the next time**
+**You did all the hard work - it sit in your project - will you repeat it all again the next time**
 
 So why not just convert your effort into your skills !!!
 
