@@ -1,32 +1,30 @@
-# Using your **project-skill-studio ** Skill
+# Using your new Skills
 
-## Where fo I start 
-Just ask the Skill 
-<img width="1307" height="1090" alt="image" src="https://github.com/user-attachments/assets/7ed5308c-716f-49c7-87ab-9aa95e6648c4" />
+## Where do I start 
+Just describe your project and ask for a skill studio:
 
-### Using the Tracker Dashboard
-Track how many skills you created during your project by simply doing what you do !!!
-<img width="910" height="72" alt="image" src="https://github.com/user-attachments/assets/0a909371-a94b-4925-afec-3953c3bf0f2c" />
+`"Run project skill studio on my [project name] — [one-line description]."`
 
-Once converted - ensure they allign to your canon, and other instructions you gave it -- in my case - i asked it to always see if there is options for loop+MCP 
-<img width="911" height="274" alt="image" src="https://github.com/user-attachments/assets/3c6dca05-3b00-4455-8223-9c3e33bcefb5" />
+It will interview you (short selection prompts, not an essay), propose a roster for your confirmation, then build and package the suite.
 
-#### Actions
-Start creating your prompt 
+### Samples
+<img width="336" height="40" alt="image" src="https://github.com/user-attachments/assets/48d3bbe4-8947-43bf-821e-1d131bc29f28" />
 
-<img width="677" height="421" alt="image" src="https://github.com/user-attachments/assets/f20b5266-1559-4115-9b7d-3b410a1fcddf" />
-
-You can modify the prompt add skills i.e. to multitask etc.
-
-Sample Explain
-<img width="228" height="500" alt="image" src="https://github.com/user-attachments/assets/30c35e75-0290-48ac-be4b-25728ae2cab5" />
-
-### Fun note
-
- 
-
-
-
-
-
+>How to use project-skill-studio
+> It builds a new skill suite from scratch for a project that doesn't have one yet.
+> 1. Trigger it — say something like:
+>> "/project-skill-studio Build me a skill suite for [project description]"
+>> "/project-skill-studio Skill up this project" (then describe or paste details about it)
+> 2. Answer the interview — it'll ask about:
+>> What the project actually is and its active delivery lines (physical product? app? content?)
+>> Where the canonical sources of truth live (files, folders, specs — the equivalent of CRA's card_data.py and Drive structure)
+>> What needs tracking (versions, decisions, status)
+> 3. Review the proposed roster 
+>>— it designs a skill list: one canon skill, one build skill per delivery line, plus studio-ops skills (tracker, QA-equivalent, evidence-gate equivalent) 
+>>— before building anything, so you can adjust scope.
+> 4. It builds and packages 
+>>SKILL.md files authored, .skill packages created, presented with Save buttons (same as the CRA skills), plus the tracking scaffolding: 
+>>SESSION_STATE.md, 
+>>PROJECT_TRACKER.json, 
+>> also a decision log, and a dashboard on request.
 
