@@ -1,24 +1,4 @@
-# Welcome to the project-skill-studio (Claud Skills) 
-
-****You did all the hard work - and it all sit in your project - but you will need to repeat it all again the next time
-
-So why not just convert your effort into your skills !!!
-
-In this project I did just that - it started as a Card game - so I wanted to repeat all that if I ever build another.
-
-With this project you simply run the Project-Skill-Studio Skill to convert your chats and sessions into skills
-
-As it does this it creates a tracker and skill to create more trackers 
-
-<img width="600" height="370" alt="image" src="https://github.com/user-attachments/assets/cd5f437c-aa3a-4551-a9d0-148c8f1f3541" />
-
-### Quick Walkthrough 
-
-https://github.com/user-attachments/assets/55736553-befe-46ee-b8bd-5be814377568
-
-## Once installed - use your tracker to review status and generate prompts 
-
-<img width="895" height="154" alt="image" src="https://github.com/user-attachments/assets/2ab1fe14-d088-44a2-82bf-3d28f10b3b60" />
+# Using your **project-skill-studio ** Skill
 
 ## Where fo I start 
 Just ask the Skill 
