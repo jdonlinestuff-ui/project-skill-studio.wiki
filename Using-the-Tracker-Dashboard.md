@@ -7,7 +7,7 @@
 ### Actions
 **The critical thing to know:** None of these buttons do anything by themselves. <br>
 Tapping them only marks your choice inside the dashboard — CLAUDE can't see any of it. <br>
-**CREATE PROMPT **is the bridge: <br>
+**CREATE PROMPT** is the bridge: <br>
 >It turns your taps into a plain-language message, <br>
 >you paste that into chat, <br>
 >and only then do Claude actually act on it, update the tracker, and re-render.<br>
