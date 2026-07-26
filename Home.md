@@ -10,4 +10,10 @@ So why not just convert your effort into your skills !!!
 
 <img width="700" height="423" alt="image" src="https://github.com/user-attachments/assets/cd5f437c-aa3a-4551-a9d0-148c8f1f3541" />
 
+### Pages
+* [[How to use  project‐skill‐studio]] — start here
+* [[The three dashboard set]] — **new:** a run now builds three dashboards, and asks before hosting any of them
+* [[The Tracker Dashboard is so MUCH more]] — the Actions buttons and CREATE PROMPT
+* [[Tracker Shell Samples]] — what the dashboards actually look like
+
 

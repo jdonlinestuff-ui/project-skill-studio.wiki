@@ -1,3 +1,8 @@
+> **Heads up — you now get three dashboards, not one.** This page covers the **Skill
+> builder** (the one with the Actions buttons and CREATE PROMPT). A standard run also
+> builds a **Facilitator** page and a **Resources** page, both read-only — no Actions, no
+> CREATE PROMPT, on purpose. See [[The three dashboard set]].
+
 ## Prepare and generate your Tracker Dashboard
 **Track how many skills you created during your project by simply doing what you do !!!**<br>
 > **In your project chat** <br>

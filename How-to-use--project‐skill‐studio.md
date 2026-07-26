@@ -30,8 +30,18 @@ It will interview you (short selection prompts, not an essay), propose a roster 
 > 4. It builds and packages 
 >>**SKILL.md** files authored (.skill packages created, presented with Save buttons (same as the CRA skills), <br>
 >>plus the tracking scaffolding: <br>
->>**SESSION_STATE.md**, and **PROJECT_TRACKER.json**, <br>
->> also a decision log, and a dashboard on request.
-> 5. You install 
+>>**SESSION_STATE.md**, and **one tracker JSON per delivery line** (e.g. DESIGN_TRACKER.json, ONLINE_DEV_TRACKER.json), <br>
+>> also a decision log, and **three dashboards** — see step 5.
+> 5. You get three dashboards, not one 
+>>**Skill builder** — your skills, their state, what's gone stale (the one with the Actions buttons)<br>
+>>**Facilitator** — the running order, the rules people ask about mid-session, and today's known bugs, for whoever is actually running your thing<br>
+>>**Resources** — what exists, what state it's in, and where to start — the orientation page<br>
+>>All three read the same trackers. Full detail: [[The three dashboard set]]
+> 6. It asks whether to host them 
+>>You'll be asked, per dashboard, whether you want it **hosted as a live artifact** or just handed to you as a file.<br>
+>>Files are the default. Hosting means anyone with the link can read it, and the sync-back channel opens — <br>
+>>still manual, you still prompt and explicitly approve every write, but it now exists.<br>
+>>Your answer gets logged as a decision. **"No" is a complete answer.**
+> 7. You install 
 >>tap Save on each presented skill, same mechanism as always
 
