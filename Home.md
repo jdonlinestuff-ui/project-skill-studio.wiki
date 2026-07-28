@@ -1,19 +1,39 @@
-# Welcome to the project-skill-studio (Claud Skills) 
+# project-skill-studio
 
-**You did all the hard work - it sit in your project - will you repeat it all again the next time**
+**You already did the hard work. It's sitting in one project's chat history. Next project, you do it again from scratch.**
 
-So why not just convert your effort into your skills !!!
+This skill turns that work into skills. Point it at a project and it interviews you, designs a set of project-specific skills, writes and packages them, and sets up the tracking that keeps them honest across sessions.
 
-> In this project I did just that - it started as a Card game - so I wanted to repeat all that if I ever build another.<br>
-> With this project you simply run the **Project-Skill-Studio **Skill to convert your chats and sessions into skills <br>
->As it does this it creates a tracker and skill to create more trackers 
+It started on a real project — a card-game design studio that grew to 20+ skills across three classes. What is encoded here is the pattern, not that project.
 
-<img width="700" height="423" alt="image" src="https://github.com/user-attachments/assets/cd5f437c-aa3a-4551-a9d0-148c8f1f3541" />
+![Skill builder dashboard](screenshots/skill-builder-full.png)
 
-### Pages
-* [[How to use  project‐skill‐studio]] — start here
-* [[The three dashboard set]] — **new:** a run now builds three dashboards, and asks before hosting any of them
-* [[The Tracker Dashboard is so MUCH more]] — the Actions buttons and CREATE PROMPT
-* [[Tracker Shell Samples]] — what the dashboards actually look like
+## What a run gives you
 
+| | |
+|---|---|
+| **A skill roster** | One canon skill, one build skill per active delivery line, plus studio-ops skills. Packaged as `.skill` files with Save buttons. |
+| **Tracking discipline** | `SESSION_STATE.md`, one tracker JSON per delivery line, a decision log. |
+| **Three dashboards** | Skill builder, Facilitator, Resources — all reading the same trackers. |
+| **A hosting question** | Asked per dashboard, after they're built. Files are the default. "No" is a complete answer. |
 
+## Where to go next
+
+**New here**
+[[Quickstart]] · [[Install]] · [[Run a studio|Run-a-studio]] · [[What the interview asks|Intake-questions]]
+
+**Understand the skills it writes**
+[[Skill roster and classes|Skill-roster-and-classes]] · [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]] · [[The work loop and tools|Work-loop-and-tools]] · [[Working rules|Working-rules]] · [[Canon-first workflow|Canon-first-workflow]]
+
+**Understand the dashboards**
+[[The dashboard set|The-dashboard-set]] · [[Actions and CREATE PROMPT|Actions-and-CREATE-PROMPT]] · [[Samples]] · [[Hosting and privacy|Hosting-and-privacy]]
+
+**Building or maintaining one**
+[[Build a dashboard|Build-a-dashboard]] · [[Design rules|Design-rules]] · [[Conformance checklist|Conformance-checklist]] · [[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]] · [[Maintaining a studio|Maintaining-a-studio]]
+
+**Reference**
+[[Reference files|Reference-files]] · [[Glossary]] · [[FAQ]] · [[What's new|Whats-new]] · [[Roadmap]] · [[Contributing]]
+
+## The one rule worth reading before anything else
+
+A dashboard is a **view over a tracker**, never a copy of it. If a number is wrong you fix the tracker and re-generate. Nobody edits a dashboard to correct a fact — that is the drift the whole discipline exists to prevent.

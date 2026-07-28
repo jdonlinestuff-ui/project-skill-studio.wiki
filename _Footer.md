@@ -1,0 +1,1 @@
+Wiki for **project-skill-studio v1.11.0** · dashboard authority `DASHBOARD_SPEC.md` **v3.4** · screenshots in the **Slate** scheme, taken from the real reference builds in [`references/`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references) · [CC0-1.0](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/LICENSE)
