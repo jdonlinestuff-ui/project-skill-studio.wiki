@@ -1,39 +1,44 @@
+![project-skill-studio](screenshots/hero.png)
+
 # project-skill-studio
 
-**You already did the hard work. It's sitting in one project's chat history. Next project, you do it again from scratch.**
+You work out how a project should run — where the real files live, what must never change silently, what "done" means for each line. Then the session ends, and that knowledge lives in a transcript nobody will read again. Next project, you start over.
 
-This skill turns that work into skills. Point it at a project and it interviews you, designs a set of project-specific skills, writes and packages them, and sets up the tracking that keeps them honest across sessions.
+This turns that into skills. It interviews the project, designs the roster it actually needs, writes and packages the skills, and installs the tracking that keeps them honest six sessions later.
 
-It started on a real project — a card-game design studio that grew to 20+ skills across three classes. What is encoded here is the pattern, not that project.
+It came out of a real studio — a card-game project that grew past 20 skills across three classes. What's encoded here is the pattern, not that project.
 
-![Skill builder dashboard](screenshots/skill-builder-full.png)
+## Start here
 
-## What a run gives you
+**[[How it works|How-it-works]]** — four pictures, almost no prose. Read this one.
+**[[Quickstart]]** — the whole thing on one screen.
+**[[Install]]** — two minutes, and one thing Claude can't do for you.
+
+## What one run leaves behind
 
 | | |
 |---|---|
-| **A skill roster** | One canon skill, one build skill per active delivery line, plus studio-ops skills. Packaged as `.skill` files with Save buttons. |
-| **Tracking discipline** | `SESSION_STATE.md`, one tracker JSON per delivery line, a decision log. |
-| **Three dashboards** | Skill builder, Facilitator, Resources — all reading the same trackers. |
-| **A hosting question** | Asked per dashboard, after they're built. Files are the default. "No" is a complete answer. |
+| **A skill roster** | One canon skill, one per active delivery line, plus ops. Packaged as `.skill` files with Save buttons. |
+| **Memory that survives** | `SESSION_STATE.md`, one tracker JSON per line, a decision log. Sessions resume instead of restarting. |
+| **Three dashboards** | One for building, one for running the room, one for orienting someone new. All reading the same trackers. |
+| **A question, asked once** | Hosted, or files? Files are the default. Your answer gets logged and nobody asks again. |
 
-## Where to go next
+## The rule everything else hangs off
 
-**New here**
-[[Quickstart]] · [[Install]] · [[Run a studio|Run-a-studio]] · [[What the interview asks|Intake-questions]]
+**A dashboard is a view over a tracker, never a copy of it.**
 
-**Understand the skills it writes**
-[[Skill roster and classes|Skill-roster-and-classes]] · [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]] · [[The work loop and tools|Work-loop-and-tools]] · [[Working rules|Working-rules]] · [[Canon-first workflow|Canon-first-workflow]]
+Number wrong? Fix the tracker and re-generate. Nobody edits the page to correct a fact — that's the drift this whole discipline exists to stop. And every status carries the evidence it came from, or it reads pending. No note, no claim.
 
-**Understand the dashboards**
-[[The dashboard set|The-dashboard-set]] · [[Actions and CREATE PROMPT|Actions-and-CREATE-PROMPT]] · [[Samples]] · [[Hosting and privacy|Hosting-and-privacy]]
+## The rest
 
-**Building or maintaining one**
+**The skills it writes**
+[[Skill roster and classes|Skill-roster-and-classes]] · [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]] · [[The work loop and tools|Work-loop-and-tools]] · [[Working rules|Working-rules]] · [[Canon-first workflow|Canon-first-workflow]] · [[What the interview asks|Intake-questions]]
+
+**The dashboards**
+[[The dashboard set|The-dashboard-set]] · [[Skill builder|Dashboard-Skill-builder]] · [[Facilitator|Dashboard-Facilitator]] · [[Resources|Dashboard-Resources]] · [[Actions and CREATE PROMPT|Actions-and-CREATE-PROMPT]] · [[Samples]] · [[Hosting and privacy|Hosting-and-privacy]]
+
+**Building and maintaining**
 [[Build a dashboard|Build-a-dashboard]] · [[Design rules|Design-rules]] · [[Conformance checklist|Conformance-checklist]] · [[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]] · [[Maintaining a studio|Maintaining-a-studio]]
 
 **Reference**
 [[Reference files|Reference-files]] · [[Glossary]] · [[FAQ]] · [[What's new|Whats-new]] · [[Roadmap]] · [[Contributing]]
-
-## The one rule worth reading before anything else
-
-A dashboard is a **view over a tracker**, never a copy of it. If a number is wrong you fix the tracker and re-generate. Nobody edits a dashboard to correct a fact — that is the drift the whole discipline exists to prevent.

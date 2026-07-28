@@ -1,10 +1,12 @@
 # Install
 
+Two minutes. And one thing Claude genuinely cannot do for you.
+
 ## Claude.ai
 
-Settings → Capabilities → Skills → Upload → select `project-skill-studio.skill`.
+Settings → Capabilities → Skills → Upload → pick `project-skill-studio.skill`.
 
-Get that file either from the repo's release assets, or by packaging the folder yourself with skill-creator's `package_skill.py`.
+Get that file from the repo's release assets, or package the folder yourself with skill-creator's `package_skill.py`.
 
 ## Claude Code
 
@@ -16,18 +18,20 @@ cp -r project-skill-studio ~/.claude/skills/
 cp -r project-skill-studio /path/to/repo/.claude/skills/
 ```
 
-## Also install: skill-creator
+## Install skill-creator too
 
-This skill uses Anthropic's **skill-creator** for authoring and packaging the skills it designs. Install it alongside. Without it you'll get skill *content* but no packaged `.skill` files.
+This skill uses Anthropic's **skill-creator** to author and package what it designs. Skip it and you get skill *content* with no packaged `.skill` files at the end — which is most of the value gone.
+
+## The thing Claude can't do
+
+**Claude cannot install a skill into your account.** It writes them, packages them, and hands you the files. You tap Save.
+
+So when a tracker row says `REINSTALL`, that means "present the packaged file again so the owner can save it". It is not a state Claude can clear on its own, and it will never mark something installed on your behalf.
+
+## Check it took
+
+Ask for a run ([[Quickstart]] step 2). A working install answers with the **interview** — short questions about your project. If it starts writing skills immediately, something didn't load.
 
 ## Format
 
-Follows the open [Agent Skills](https://www.anthropic.com/news/skills) format, so it ports to any tool that adopts the standard.
-
-## What Claude cannot do
-
-**Claude cannot install a skill for you.** It can author, package and present the file — you tap Save. When a tracker row says `REINSTALL`, that means "re-present the packaged file for the owner to save", not "reinstall it yourself".
-
-## Check it's working
-
-Ask for a run ([[Quickstart]] step 2). A working install answers with the interview — short selection prompts about your project — rather than starting to write skills immediately.
+Built on the open [Agent Skills](https://www.anthropic.com/news/skills) format, so it ports to anything that adopts the standard.

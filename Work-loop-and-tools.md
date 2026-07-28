@@ -1,12 +1,14 @@
 # The work loop, and the tool rule
 
-Two blocks every generated skill carries, from [`references/skill-baseline.md`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/skill-baseline.md). There are no one-shot deliverables on anything that touches canon.
+Two blocks every generated skill carries ([`references/skill-baseline.md`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/skill-baseline.md)).
+
+**There are no one-shot deliverables on anything that touches canon.**
 
 ## DRAFT → VERIFY → PROOF → REVISE → REGISTER
 
 **DRAFT** — the smallest reviewable unit. One module, one content slice, one page set, one gate report. Not the whole artefact.
 
-**VERIFY** — the skill's own named checks: a canon diff, counts and ranges, tests or golden files, a style gate, a live rule fetch. The skill states which. *"Looks right"* is not a check.
+**VERIFY** — the skill's own named checks: a canon diff, counts and ranges, tests or golden files, a style gate, a live rule fetch. The skill states which ones. *"Looks right"* is not a check.
 
 **PROOF** — owner review for content, visual and commercial output, via the dashboard trio, numbered feedback, or a rendered proof. Purely machine-verifiable output (passing tests, format conversions) may skip to REGISTER.
 
@@ -24,8 +26,8 @@ Connected tools before manual workarounds:
 * vendor documentation tools for that vendor's platform facts
 * web search and fetch for anything that must be live-verified — policies, standard editions, prices, platform rules
 
-If a needed capability has no connected tool, the connector registry gets searched and the connect options surfaced to you. Never a hand-rolled integration, and never an answer from memory on something a connected tool could verify.
+No connected tool for a needed capability? The connector registry gets searched and the options surfaced to you. Never a hand-rolled integration. **Never an answer from memory on something a connected tool could verify.**
 
 ## The install boundary
 
-Claude cannot install a skill into your account. A `REINSTALL` status is an instruction to **re-present the packaged file** so you can tap Save — not a state Claude can clear itself, and never a thing it marks installed on your behalf.
+Claude cannot install a skill into your account. A `REINSTALL` status means **re-present the packaged file so the owner can save it** — not a state Claude can clear itself, and never something it marks installed on your behalf.

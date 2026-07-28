@@ -1,10 +1,12 @@
 # Decision log format
 
-Anything design-controlled changes only through a dated decision-log entry. That's working rule 2, and it's the mechanism that stops canon drifting by conversation.
+Anything design-controlled changes through a dated decision-log entry. That's working rule 2, and it's the mechanism that stops canon drifting by conversation.
 
 ## Where it lives
 
-A **decision-log folder at the canon root**, one dated markdown file per decision, alongside `SESSION_STATE.md` and the tracker JSONs. Not a single append-only file: one decision, one file, so a decision can be cited by name and can't be quietly edited inside a wall of text.
+A **decision-log folder at the canon root**, one dated markdown file per decision, alongside `SESSION_STATE.md` and the tracker JSONs.
+
+Not a single append-only file. One decision, one file — so it can be cited by name, and can't be quietly edited inside a wall of text.
 
 ```
 canon-root/
@@ -17,11 +19,11 @@ canon-root/
     └── 2026-07-28-D15-pivot-digital-source-to-repo.md
 ```
 
-Filename: `<ISO date>-<D-ref>-<short-slug>.md`. The date first so the folder sorts chronologically, the ref so it can be cited, the slug so you can find it without opening it.
+Filename: `<ISO date>-<D-ref>-<short-slug>.md`. Date first so the folder sorts chronologically, ref so it can be cited, slug so you can find it without opening it.
 
 ## The entry
 
-Five things have to be recoverable from an entry six months later: what was decided, when and by whom, what it rests on, **what it invalidates**, and what the alternatives were.
+Five things have to be recoverable six months later: what was decided, when and by whom, what it rests on, **what it invalidates**, and what the alternatives were.
 
 ```markdown
 # D13 — Register digital-only mechanics (E1/E2/E3)
@@ -53,7 +55,9 @@ would diverge with nothing recording it.
 Q11 — does E1 need a facilitator-visible indicator, or is it silent?
 ```
 
-**"Invalidates" is the section that earns the format.** A decision that names nothing it breaks is usually a decision nobody has thought through. Each row named there gets re-marked in its tracker with `D13` in the evidence note — deliberately, by someone who looked at it. There is no automatic cascade; see [[Working rules|Working-rules]] rule 2.
+**"Invalidates" is the section that earns the format.** A decision that names nothing it breaks is usually a decision nobody has thought through.
+
+Each row named there gets re-marked in its tracker with `D13` in the evidence note — deliberately, by someone who looked. There is no automatic cascade. → [[Working rules|Working-rules]] rule 2
 
 ## What the tracker holds
 
@@ -66,7 +70,7 @@ The log holds the reasoning. The trackers hold the state, in two separate places
 
 An open decision is `choice: null`, and it surfaces on the [[Facilitator dashboard|Dashboard-Facilitator]] and in `SESSION_STATE.md` under *Decisions awaiting owner*. Calling it sets `choice`, fills `resolved`, adds the `decisions[]` row pointing at the log file, and re-marks whatever the entry says it invalidates.
 
-`SESSION_STATE.md` carries only the last three to five decisions, one line each, with the log filename. It is not a history dump — that's what the folder is for.
+`SESSION_STATE.md` carries only the last three to five decisions, one line each, with the filename. It is not a history dump — that's what the folder is for.
 
 Schemas: [`tracker-schema.md`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/tracker-schema.md) · [`session-state-template.md`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/session-state-template.md).
 
@@ -75,17 +79,19 @@ Schemas: [`tracker-schema.md`](https://github.com/jdonlinestuff-ui/project-skill
 * Any change to a design-controlled value
 * Adding, retiring or parking a skill, and any suite version bump
 * A new delivery line, or a line being cancelled
-* The **hosting answer**, per surface, with the date and which pages it covered ([[Hosting and privacy|Hosting-and-privacy]])
+* The **hosting answer**, per surface, with the date and which pages it covered → [[Hosting and privacy|Hosting-and-privacy]]
 * A scope decision that unblocks a gated skill
-* Choosing between two canonical assets that disagree — with both sources cited ([[Canon-first workflow|Canon-first-workflow]])
+* Choosing between two canonical assets that disagree — with both cited → [[Canon-first workflow|Canon-first-workflow]]
 
 ## What doesn't
 
-Numbered defects (they live in the register — [[Defects, issues and refs|Defects-and-refs]]), issues, and anything you haven't actually decided yet. A decision entry written for a preference nobody committed to is worse than no entry: it reads as settled.
+Numbered defects (they live in the register → [[Defects, issues and refs|Defects-and-refs]]), issues, and anything you haven't actually decided yet.
 
-## Conventions that keep it usable
+A decision entry written for a preference nobody committed to is worse than no entry. It reads as settled.
 
-* **One decision per file.** A file with three decisions in it gets cited for the wrong one.
-* **Never edit a called decision.** Supersede it with a new entry that names the old ref, and the older entry keeps a supersession line at the top.
-* **Refs are unique programme-wide** — `D` in the one prefix registry. A ref reused for two things is a real defect; the reference programme carries one id used for three, and its hub flags it rather than renumbering underneath the changelogs that already cite it.
-* **"No" is a decision.** Declining to host, declining a mechanic, declining a line — logged the same way, with the same date and reasoning.
+## Four conventions that keep it usable
+
+* **One decision per file.** A file with three decisions in it gets cited for the wrong one
+* **Never edit a called decision.** Supersede it with a new entry naming the old ref; the older entry keeps a supersession line at the top
+* **Refs are unique programme-wide** — `D` in the one prefix registry. A ref reused for two things is a real defect
+* **"No" is a decision.** Declining to host, declining a mechanic, declining a line — logged the same way, with the same date and reasoning

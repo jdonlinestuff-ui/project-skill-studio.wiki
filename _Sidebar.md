@@ -1,6 +1,7 @@
 ### project-skill-studio
 **Start here**
 * [[Home]]
+* [[How it works|How-it-works]]
 * [[Quickstart]]
 * [[Install]]
 * [[Run a studio|Run-a-studio]]

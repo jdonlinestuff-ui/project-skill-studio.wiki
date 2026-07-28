@@ -1,0 +1,260 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Wiki diagram source — project-skill-studio</title>
+<!--
+  SOURCE FILE for the authored wiki illustrations. Not a dashboard, and deliberately
+  NOT bound by DASHBOARD_SPEC.md — these are marketing/explanatory images.
+
+  Captures (element id -> file), at 2x:
+    #hero -> wiki/screenshots/hero.png
+    #d1   -> wiki/screenshots/workflow-run.png
+    #d2   -> wiki/screenshots/workflow-sync.png
+    #d3   -> wiki/screenshots/workflow-views.png
+    #d4   -> wiki/screenshots/workflow-session.png
+
+  Edit here, re-capture those five elements, done. Do not hand-edit the PNGs.
+-->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#0B0E10; --ink:#14181B; --line:#E2E6E7; --paper:#F4F6F6; --card:#FFFFFF;
+    --body:#41494E; --muted:#8B949A; --dimText:#9AA4AA;
+    --neon:#34D3B7; --teal:#1F7F72;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;font-family:"Space Grotesk",Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+  .sheet{width:1000px;margin:20px;border-radius:10px;overflow:hidden;background:var(--paper)}
+  .band{background:var(--void);padding:24px 30px 26px}
+  .pill{display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:100px;
+        border:1px solid rgba(52,211,183,.35);background:rgba(52,211,183,.08);
+        font:600 10px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--neon)}
+  .dot{width:5px;height:5px;border-radius:50%;background:var(--neon);display:block}
+  .band h1{font:700 36px/1.1 "Space Grotesk",sans-serif;letter-spacing:-.028em;color:#fff;margin:14px 0 0}
+  .band .sub{font:400 15px/1.55 "Space Grotesk",sans-serif;color:var(--dimText);margin:11px 0 0;max-width:64ch}
+  .body{padding:24px 30px 28px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:8px}
+  .h{font:600 17px/1.2 "Space Grotesk",sans-serif;letter-spacing:-.018em;color:var(--ink)}
+  .t{font:400 13.5px/1.6 "Space Grotesk",sans-serif;color:var(--body)}
+  .m{font:600 10px/1 "IBM Plex Mono",monospace;letter-spacing:.15em;color:var(--muted)}
+  .kv{font:500 12.5px/1.5 "IBM Plex Mono",monospace;color:var(--teal)}
+  .n{font:700 30px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:#D8DEE0;flex:0 0 46px}
+  .n.on{color:var(--teal)}
+  .chip{display:inline-block;font:700 9.5px/1 "IBM Plex Mono",monospace;letter-spacing:.11em;
+        padding:7px 10px;border-radius:100px;white-space:nowrap}
+  .you{background:var(--ink);color:#fff}
+  .it{background:#EDF0F1;color:var(--muted)}
+  .step{display:flex;gap:18px;align-items:flex-start;padding:16px 20px}
+  .arrow{font:400 18px/1 "Space Grotesk",sans-serif;color:var(--teal);align-self:center}
+  .box{padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+  .zone{border:1px solid #D5DBDC;border-radius:8px;padding:16px;position:relative;background:#EBEEEF}
+  .zlbl{position:absolute;top:-7px;left:16px;background:var(--paper);padding:0 8px;
+        font:700 9px/1 "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--muted)}
+  .pull{font:500 17px/1.45 "Space Grotesk",sans-serif;letter-spacing:-.015em;color:var(--ink)}
+  .statn{font:700 34px/1 "Space Grotesk",sans-serif;letter-spacing:-.04em;color:#fff}
+  .statl{font:500 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.13em;color:var(--muted);margin-top:6px}
+</style></head><body>
+
+<!-- HERO -> hero.png -->
+<div class="sheet" id="hero" style="background:var(--void)">
+  <div style="padding:44px 44px 0">
+    <span class="pill"><i class="dot"></i>PROJECT-SKILL-STUDIO · v1.11.0</span>
+    <h1 style="font-size:52px;line-height:1.05;letter-spacing:-.035em;margin:22px 0 0;max-width:20ch;color:#fff">
+      You already did the hard work.<br><span style="color:var(--neon)">It's stuck in a chat log.</span></h1>
+    <p style="font:400 17px/1.5 'Space Grotesk',sans-serif;color:var(--dimText);margin:18px 0 0;max-width:56ch">
+      Point this at a project. It interviews you, designs the skills that project actually needs, writes and packages them, then installs the tracking that keeps them honest six sessions later.</p>
+  </div>
+  <div style="padding:30px 44px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+    <div style="padding:16px 18px;border:1px solid #22282C;border-radius:8px;background:#101418">
+      <div class="m" style="color:var(--neon);margin-bottom:9px">01 / ROSTER</div>
+      <div style="font:600 16px/1.25 'Space Grotesk',sans-serif;color:#fff;letter-spacing:-.018em">Skills, packaged</div>
+      <div style="font:400 13px/1.55 'Space Grotesk',sans-serif;color:var(--dimText);margin-top:6px">One canon skill, one per delivery line, plus ops. Save buttons, not homework.</div>
+    </div>
+    <div style="padding:16px 18px;border:1px solid #22282C;border-radius:8px;background:#101418">
+      <div class="m" style="color:var(--neon);margin-bottom:9px">02 / MEMORY</div>
+      <div style="font:600 16px/1.25 'Space Grotesk',sans-serif;color:#fff;letter-spacing:-.018em">State that survives</div>
+      <div style="font:400 13px/1.55 'Space Grotesk',sans-serif;color:var(--dimText);margin-top:6px">A state file, one tracker per line, a decision log. Sessions resume instead of restarting.</div>
+    </div>
+    <div style="padding:16px 18px;border:1px solid #22282C;border-radius:8px;background:#101418">
+      <div class="m" style="color:var(--neon);margin-bottom:9px">03 / SURFACES</div>
+      <div style="font:600 16px/1.25 'Space Grotesk',sans-serif;color:#fff;letter-spacing:-.018em">Three dashboards</div>
+      <div style="font:400 13px/1.55 'Space Grotesk',sans-serif;color:var(--dimText);margin-top:6px">One for building, one for running the room, one for orienting someone new.</div>
+    </div>
+  </div>
+  <div style="margin:30px 0 0;padding:22px 44px;border-top:1px solid #1E2428;display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+    <div><div class="statn">6</div><div class="statl">PHASES PER RUN</div></div>
+    <div><div class="statn">1</div><div class="statl">TRACKER PER LINE</div></div>
+    <div><div class="statn">3</div><div class="statl">DASHBOARDS, ONE SOURCE</div></div>
+    <div><div class="statn" style="color:var(--neon)">0</div><div class="statl">STATUSES TYPED BY HAND</div></div>
+  </div>
+  <div style="padding:0 44px 40px">
+    <div style="margin-top:22px;padding:18px 20px;border-radius:8px;background:#101418;border-left:3px solid var(--neon)">
+      <div style="font:500 17px/1.45 'Space Grotesk',sans-serif;letter-spacing:-.015em;color:#fff">
+        Every status carries the evidence it came from, or it reads pending. That one rule is the difference between a dashboard and a poster.</div>
+    </div>
+  </div>
+</div>
+
+<!-- RUN -> workflow-run.png -->
+<div class="sheet" id="d1">
+  <div class="band">
+    <span class="pill"><i class="dot"></i>THE RUN</span>
+    <h1>Six phases. You answer twice, approve twice.</h1>
+    <p class="sub">It reads before it asks, proposes before it writes, and hands you files at the end.</p>
+  </div>
+  <div class="body">
+    <div style="display:grid;gap:8px">
+      <div class="card"><div class="step">
+        <div class="n on">01</div>
+        <div style="flex:1"><div class="h">Intake</div>
+          <div class="t">Reads the conversation, your files and connected tools first — then asks only what it couldn't find. Canon, active delivery lines, and what your live operation actually is.</div></div>
+        <span class="chip you">YOU ANSWER</span>
+      </div></div>
+      <div class="card"><div class="step">
+        <div class="n">02</div>
+        <div style="flex:1"><div class="h">Scaffold canon</div>
+          <div class="t"><span class="kv">SESSION_STATE.md</span>, one tracker JSON per active line, a decision-log folder. An existing tracker gets adopted, never duplicated.</div></div>
+        <span class="chip it">IT WRITES</span>
+      </div></div>
+      <div class="card"><div class="step">
+        <div class="n on">03</div>
+        <div style="flex:1"><div class="h">Propose the roster</div>
+          <div class="t">A table — name, class, scope, build order — before a single line is authored. Canon skill first, tracker second. Cut what you don't want right here.</div></div>
+        <span class="chip you">YOU APPROVE</span>
+      </div></div>
+      <div class="card"><div class="step">
+        <div class="n">04</div>
+        <div style="flex:1"><div class="h">Author the skills</div>
+          <div class="t">Same spine every time: canon block, session loop, your project's tool quirks, the working rules, and a hard line between what it may change and what it may only report on.</div></div>
+        <span class="chip it">IT WRITES</span>
+      </div></div>
+      <div class="card"><div class="step">
+        <div class="n on">05</div>
+        <div style="flex:1"><div class="h">Build the dashboards</div>
+          <div class="t">All three, reading the trackers from step 02. Then the hosting question, one surface at a time — and &ldquo;no&rdquo; is a complete answer.</div></div>
+        <span class="chip you">YOU CHOOSE</span>
+      </div></div>
+      <div class="card"><div class="step">
+        <div class="n on">06</div>
+        <div style="flex:1"><div class="h">Package and hand over</div>
+          <div class="t"><span class="kv">.skill</span> files with Save buttons, one suite version for the whole studio, and a decision-log entry naming the roster and every open question.</div></div>
+        <span class="chip you">YOU TAP SAVE</span>
+      </div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SYNC -> workflow-sync.png -->
+<div class="sheet" id="d2">
+  <div class="band">
+    <span class="pill"><i class="dot"></i>THE SYNC CONTRACT</span>
+    <h1>Marking rows changes nothing until you paste.</h1>
+    <p class="sub">Buttons on a dashboard are recorded in the page. Claude can't see them. That's the design — the hand-off is something you read before you send it.</p>
+  </div>
+  <div class="body">
+    <div style="display:grid;grid-template-columns:1fr 66px 1fr;gap:10px;align-items:stretch">
+      <div class="zone"><span class="zlbl">IN THE PAGE</span>
+        <div style="display:flex;gap:12px;align-items:stretch">
+          <div class="box" style="flex:1">
+            <div class="m" style="margin-bottom:9px;color:var(--teal)">01</div>
+            <div class="h" style="font-size:15px">Mark the rows</div>
+            <div class="t" style="margin-top:6px"><b>!</b> explain · <b>✓</b> proceed · <b>+</b> improve, with your own note</div>
+          </div>
+          <div class="arrow">→</div>
+          <div class="box" style="flex:1">
+            <div class="m" style="margin-bottom:9px;color:var(--teal)">02</div>
+            <div class="h" style="font-size:15px">CREATE PROMPT</div>
+            <div class="t" style="margin-top:6px">compiles your marks into plain language, naming the revision and scope you were in</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px">
+        <div class="arrow" style="font-size:26px">→</div>
+        <div class="m" style="font-size:9px;letter-spacing:.18em;color:var(--teal)">YOU PASTE</div>
+      </div>
+      <div class="zone"><span class="zlbl">IN THE CHAT</span>
+        <div style="display:flex;gap:12px;align-items:stretch">
+          <div class="box" style="flex:1">
+            <div class="m" style="margin-bottom:9px;color:var(--teal)">03</div>
+            <div class="h" style="font-size:15px">Claude acts</div>
+            <div class="t" style="margin-top:6px">updates the tracker JSON and logs whatever you decided</div>
+          </div>
+          <div class="arrow">→</div>
+          <div class="box" style="flex:1">
+            <div class="m" style="margin-bottom:9px;color:var(--teal)">04</div>
+            <div class="h" style="font-size:15px">Re-render</div>
+            <div class="t" style="margin-top:6px">the dashboard re-reads the tracker and shows the new state</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="box" style="margin-top:16px;border-left:3px solid var(--ink)">
+      <div class="pull">No Save button. No Export. One sync action you can read, edit and approve before it touches anything.</div>
+    </div>
+  </div>
+</div>
+
+<!-- VIEWS -> workflow-views.png -->
+<div class="sheet" id="d3">
+  <div class="band">
+    <span class="pill"><i class="dot"></i>ONE SOURCE, THREE SURFACES</span>
+    <h1>A dashboard is a view. Never a copy.</h1>
+    <p class="sub">Wrong number? Fix the tracker and re-generate. Editing the page to correct a fact is the exact drift the whole discipline exists to prevent.</p>
+  </div>
+  <div class="body">
+    <div style="display:grid;grid-template-columns:280px 44px 1fr;gap:12px;align-items:center">
+      <div class="box" style="border-left:3px solid var(--teal)">
+        <div class="m" style="margin-bottom:10px;color:var(--teal)">SOURCE OF TRUTH</div>
+        <div class="kv" style="margin-bottom:10px">DESIGN_TRACKER.json<br>ONLINE_DEV_TRACKER.json</div>
+        <div class="t">One JSON per delivery line. Every status, the evidence behind it, and the version those marks were taken from.</div>
+      </div>
+      <div style="text-align:center"><div class="arrow" style="font-size:26px">→</div></div>
+      <div style="display:grid;gap:8px">
+        <div class="box"><div style="display:flex;gap:16px;align-items:baseline">
+          <div class="h" style="font-size:15px;flex:0 0 128px">Skill builder</div>
+          <div class="t" style="flex:1">your skills, or one line's modules — open it while building</div></div></div>
+        <div class="box"><div style="display:flex;gap:16px;align-items:baseline">
+          <div class="h" style="font-size:15px;flex:0 0 128px">Facilitator</div>
+          <div class="t" style="flex:1">decisions, issues and today's defects pooled from every line — open it mid-session</div></div></div>
+        <div class="box"><div style="display:flex;gap:16px;align-items:baseline">
+          <div class="h" style="font-size:15px;flex:0 0 128px">Resources</div>
+          <div class="t" style="flex:1">programmes and people — open it when someone joins, or after three weeks away</div></div></div>
+        <div class="t" style="padding:4px;color:var(--muted)">Counts and totals compute at render, so they can't drift from the rows they describe.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SESSION -> workflow-session.png -->
+<div class="sheet" id="d4">
+  <div class="band">
+    <span class="pill"><i class="dot"></i>EVERY SESSION AFTER THE FIRST</span>
+    <h1>Open, work, close.</h1>
+    <p class="sub">Two sentences of yours at either end. The loop in the middle belongs to the skill.</p>
+  </div>
+  <div class="body">
+    <div style="display:grid;grid-template-columns:1fr 40px 1.45fr 40px 1fr;gap:8px;align-items:stretch">
+      <div class="box">
+        <div class="m" style="margin-bottom:10px">OPEN</div>
+        <div class="kv" style="font-size:13.5px">&ldquo;what is my next step&rdquo;</div>
+        <div class="t" style="margin-top:8px">reads <b>SESSION_STATE.md</b> and resumes the stated next step, no preamble</div>
+      </div>
+      <div class="arrow" style="text-align:center">→</div>
+      <div class="box" style="border-left:3px solid var(--teal)">
+        <div class="m" style="margin-bottom:11px;color:var(--teal)">THE WORK LOOP</div>
+        <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:11px">
+          <span class="chip it">DRAFT</span><span class="chip it">VERIFY</span><span class="chip it">PROOF</span>
+          <span class="chip it">REVISE</span><span class="chip it">REGISTER</span>
+        </div>
+        <div class="t">Smallest reviewable unit. Named checks, not &ldquo;looks right&rdquo;. Your sign-off on anything visual or commercial. Surgical fixes, then the canon write-back. Repeats until the gates pass.</div>
+      </div>
+      <div class="arrow" style="text-align:center">→</div>
+      <div class="box">
+        <div class="m" style="margin-bottom:10px">CLOSE</div>
+        <div class="kv" style="font-size:13.5px">/consolidate</div>
+        <div class="t" style="margin-top:8px">decisions logged, state file and tracker updated, revision bumped</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body></html>

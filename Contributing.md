@@ -1,10 +1,12 @@
 # Contributing
 
-The licence is [CC0-1.0](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/LICENSE) — public domain, no attribution required. Fork it and change whatever you like. This page is for changes meant to come *back* here.
+CC0-1.0. Public domain, no attribution required — fork it and change whatever you like.
 
-## What this repo is, so a change lands in the right file
+This page is for changes meant to come *back* here.
 
-There is one authority per subject, and prose that restates it is a copy that will drift:
+## One authority per subject
+
+Prose that restates an authority is a copy, and a copy will drift. Find the file that owns your change:
 
 | Subject | The authority |
 |---|---|
@@ -19,7 +21,7 @@ There is one authority per subject, and prose that restates it is a copy that wi
 
 ## The rules this repo applies to itself
 
-They're the same rules it bakes into generated skills, and a change that breaks one gets rejected on that basis alone:
+The same ones it bakes into generated skills. A change that breaks one gets rejected on that basis alone.
 
 * **Verify by running, not by reading.** Several bugs in this repo's history were invisible in the diff and obvious on execution: a function defined and never called, a string replace whose anchor had moved, a partial payload that crashed on `undefined.length`. Open the file, exercise the path.
 * **Surgical changes.** Re-author the one section or module, don't rebuild the file.
@@ -74,7 +76,7 @@ A page here should point at the authority rather than restate it, and every scre
 
 Screenshots are shot in the **Slate** scheme; [[Samples]] is the one page that shows all four.
 
-## Not accepted
+## Not accepted, don't bother
 
 * Speculative features for platforms nobody is on
 * A parallel renderer, mockup system, or second copy of any authority

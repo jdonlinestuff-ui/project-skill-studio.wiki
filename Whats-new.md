@@ -2,13 +2,17 @@
 
 Current: **v1.11.0** (2026-07-28) · dashboard spec **v3.4**. Full history in [`CHANGELOG.md`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/CHANGELOG.md).
 
+## Unreleased
+
+**A fifth colour scheme, Navy.** Added to both reference builds with the full 20-token set and verified numerically before going in — worst pairing 4.66:1 against AA's 4.5. Switcher order is Canon, Slate, Navy, Dark, Mono. Needs the matching `DASHBOARD_SPEC.md` §6 edit to become binding.
+
 ## v1.11.0
 
-**Facilitator and Resources are interactive again — a reversal.** v1.10.0 had made both read-only, exempt from the action trio, CREATE PROMPT and the scheme switcher, reasoning that a surface with no write-back loop didn't need the machinery that serves one. Building them for real showed the opposite: marking rows pooled from every line and compiling them into one hand-off is exactly what a review meeting is for, and a read-only briefing card removed the one thing that made opening either page mid-meeting worth it.
+**Facilitator and Resources are interactive again. This reverses last release.** v1.10.0 had made both read-only, exempt from the action trio, CREATE PROMPT and the scheme switcher, reasoning that a surface with no write-back loop didn't need the machinery that serves one. Building them for real showed the opposite: marking rows pooled from every line and compiling them into one hand-off is exactly what a review meeting is for, and a read-only briefing card removed the one thing that made opening either page mid-meeting worth it.
 
 Both now carry the trio, CREATE PROMPT and the scheme switcher, plus a click-to-scope index and dropdown/search filtering the single-line shell doesn't have. The honesty rules were never the part the controls protected, and are unchanged.
 
-**The ISSUE · PROBLEM · NEEDED triple.** Rows you have to act on can be authored as three fields instead of one flat note, because a note conflates what this is, why it matters, and what has to happen next. One-line clamp per field with a per-row expand toggle and EXPAND ALL in the bar. A row missing any of the three stays a flat note rather than shipping a guessed triple.
+**The ISSUE · PROBLEM · NEEDED triple.** Rows you have to act on can be authored as three fields instead of one flat note — because a flat note smears together what this is, why it matters, and what has to happen next. One-line clamp per field with a per-row expand toggle and EXPAND ALL in the bar. A row missing any of the three stays a flat note rather than shipping a guessed triple.
 
 **A header function/purpose/objective block**, so a dashboard states what it tracks, why, and what "done" means for that line. Hides column by column when empty, so older trackers render unchanged.
 
@@ -16,7 +20,7 @@ Both now carry the trio, CREATE PROMPT and the scheme switcher, plus a click-to-
 
 ## v1.10.0
 
-Three dashboards instead of one, and the live-artifact consent step: hosting became an explicit per-surface question with the answer logged as a decision. Intake started asking what the project's live operation actually is, and to drop the Facilitator surface for a project that has none.
+Three dashboards instead of one, and hosting became a real question: asked per surface, answer logged as a decision. Intake started asking what the project's live operation actually is, and to drop the Facilitator surface for a project that has none.
 
 ## v1.9.0
 
@@ -34,7 +38,7 @@ What's deferred, ruled out or still open: [[Roadmap]].
 
 ## If you read the old wiki
 
-Four things it said are no longer true:
+Four things it told you that are no longer true:
 
 1. **"Facilitator and Resources are read-only — no Actions, no CREATE PROMPT, no scheme switcher."** Reversed in v1.11.0. All three surfaces are interactive.
 2. **"Drop the buttons and you have a briefing card."** That framing went with the exemption.

@@ -1,8 +1,10 @@
 # Roadmap
 
-**There is no dated roadmap in the repo, and this page doesn't invent one.** What follows is what the project has *explicitly* deferred, ruled out, or left carried — each traceable to a file or a changelog entry — plus a clearly-marked set of unowned ideas.
+**There is no dated roadmap in the repo, and this page doesn't invent one.**
 
-That distinction matters more than it sounds. A roadmap of guesses reads as commitment, and this project's own rules treat an unconfirmed value as an open question rather than a plan.
+What follows is what the project has *explicitly* deferred, ruled out or left carried — each traceable to a file or a changelog entry — plus a clearly-marked set of ideas nobody owns.
+
+That line matters more than it sounds. A roadmap of guesses reads as commitment, and this project's own rules treat an unconfirmed value as an open question rather than a plan.
 
 | Section | What it means |
 |---|---|
@@ -71,7 +73,7 @@ Nobody has committed to any of these. Some come out of the wiki rebuild that pro
 
 ---
 
-## How to add to this page properly
+## How to add to this page
 
 Don't add a wish. Add either a logged decision ([[Decision log format|Decision-log-format]]) or a numbered entry in the register ([[Defects, issues and refs|Defects-and-refs]]), then reflect it here with its ref. An item on a roadmap with no ref behind it is the same failure as a status with no evidence.
 
