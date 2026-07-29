@@ -11,6 +11,7 @@ It came out of a real studio — a card-game project that grew past 20 skills ac
 ## Start here
 
 **[[How it works|How-it-works]]** — four pictures, almost no prose. Read this one.
+**[[Is this for me?|Is-this-for-me]]** — the fit test, and what a run needs from your setup.
 **[[Quickstart]]** — the whole thing on one screen.
 **[[Install]]** — two minutes, and one thing Claude can't do for you.
 
@@ -31,14 +32,20 @@ Number wrong? Fix the tracker and re-generate. Nobody edits the page to correct 
 
 ## The rest
 
-**The skills it writes**
-[[Skill roster and classes|Skill-roster-and-classes]] · [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]] · [[The work loop and tools|Work-loop-and-tools]] · [[Working rules|Working-rules]] · [[Canon-first workflow|Canon-first-workflow]] · [[What the interview asks|Intake-questions]]
+**Run & maintain a studio**
+[[Run a studio|Run-a-studio]] · [[What the interview asks|Intake-questions]] · [[Maintaining a studio|Maintaining-a-studio]]
 
 **The dashboards**
-[[The dashboard set|The-dashboard-set]] · [[Skill builder|Dashboard-Skill-builder]] · [[Facilitator|Dashboard-Facilitator]] · [[Resources|Dashboard-Resources]] · [[Actions and CREATE PROMPT|Actions-and-CREATE-PROMPT]] · [[Samples]] · [[Hosting and privacy|Hosting-and-privacy]]
+[[The dashboard set|The-dashboard-set]] · [[Skill builder|Dashboard-Skill-builder]] · [[Facilitator|Dashboard-Facilitator]] · [[Resources|Dashboard-Resources]] · [[Samples]] · [[Actions & Prompt Builder|Actions-and-CREATE-PROMPT]] · [[Hosting and privacy|Hosting-and-privacy]]
 
-**Building and maintaining**
-[[Build a dashboard|Build-a-dashboard]] · [[Design rules & conformance|Conformance-checklist]] · [[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]] · [[Maintaining a studio|Maintaining-a-studio]]
+**Building dashboards**
+[[Build a dashboard|Build-a-dashboard]] · [[Design rules & conformance|Conformance-checklist]]
+
+**The skills it writes**
+[[Skill roster and classes|Skill-roster-and-classes]] · [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]] · [[Sample generated skill|Sample-generated-skill]] · [[The work loop and tools|Work-loop-and-tools]] · [[Working rules|Working-rules]] · [[Canon-first workflow|Canon-first-workflow]]
+
+**Tracking**
+[[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]]
 
 **Reference**
 [[Reference files|Reference-files]] · [[Glossary]] · [[FAQ]] · [[What's new|Whats-new]] · [[Roadmap]] · [[Contributing]]
