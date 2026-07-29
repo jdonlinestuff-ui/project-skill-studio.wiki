@@ -2,7 +2,7 @@
 
 The full tracker shell. Rows are the studio's own skills — roster, class, install state, staleness verdict. Point it at a line tracker instead and the rows become that line's modules.
 
-**Copy [`references/dashboard-reference.html`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/dashboard-reference.html)** and point `TRACKER_SOURCE` at your JSON. Building from the spec text instead is slower and less accurate — the reference *is* the recipe.
+This surface is [`references/dashboard-reference.html`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/dashboard-reference.html) — copy it and point `TRACKER_SOURCE` at your JSON. → [[Build a dashboard|Build-a-dashboard]]
 
 ![Skill builder dashboard, full page](screenshots/skill-builder-full.png)
 

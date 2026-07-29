@@ -12,11 +12,11 @@
 
 **Suite version** — one version number for the whole studio, recorded once in the programme tracker. Any skill change bumps it and marks the changed skills `reinstall`.
 
-**REINSTALL** — a status meaning "re-present the packaged file so the owner can save it". Claude cannot install skills.
+**REINSTALL** — a status meaning "re-present the packaged file so the owner can save it". Claude cannot install skills. → [[Install]]
 
 **Evidence** — the note beside a status saying what was actually run. No note, no claim. Absent evidence, an item is pending — not pass.
 
-**Evidence baseline** — the version a tracker's marks were derived from (`evidenceBaseline`), against the version now shipping (`subjectVersion`). When they differ, every `pass` goes provisional and says why.
+**Evidence baseline** — the version a tracker's marks were derived from (`evidenceBaseline`), against the version now shipping (`subjectVersion`). When they differ, every `pass` goes provisional and says why. → [[Trackers and canon|Trackers-and-canon]]
 
 **Staleness** — a verdict, not a hunch: the skill or file claims something canon has since changed, and the note names which claim and which canon fact contradicts it.
 
@@ -26,7 +26,7 @@
 
 **The trio** — `!` EXPLAIN, `✓` PROCEED, `+` IMPROVE. Marks a row; changes nothing by itself.
 
-**CREATE PROMPT** — compiles your marks into a plain-language message you paste into chat. The only sync path from a dashboard back to Claude.
+**CREATE PROMPT** — compiles your marks into a plain-language message you paste into chat. The only sync path from a dashboard back to Claude. → [[Actions & Prompt Builder|Actions-and-CREATE-PROMPT]]
 
 **Derived, never stored** — totals and counts computed at render from the underlying rows, so they can't drift from what they describe.
 
@@ -34,7 +34,7 @@
 
 **Snapshot** — an embedded copy of tracker data, kept so the file works offline. It must announce itself with a banner and a `SNAPSHOT` stamp; it is never rendered as if it were live.
 
-**Work loop** — `DRAFT → VERIFY → PROOF → REVISE → REGISTER`, carried by every generated skill.
+**Work loop** — `DRAFT → VERIFY → PROOF → REVISE → REGISTER`, carried by every generated skill. → [[The work loop and tools|Work-loop-and-tools]]
 
 **Proof gate** — visual or commercial output needs the owner's approval on a proof before the build continues.
 

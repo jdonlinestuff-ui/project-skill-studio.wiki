@@ -12,7 +12,7 @@ They open on your machine, they show what the tracker said when they were made, 
 
 **1. Anyone with the link can read it.** The contents leave your storage — your bug list, your budget lines, your people rows. A page listing today's breakage isn't always something you want circulating.
 
-**2. It becomes a channel that can act.** Marks made in the page compile into a prompt that changes canon when pasted. That stays manual — *you* prompt, *you* read the compiled block, *you* approve, and nothing ever writes itself. But the channel now exists where it didn't, and that should be a choice you made knowingly.
+**2. It becomes a channel that can act.** The page's marks compile into a prompt that changes canon when pasted — still manual, still your approval ([[how the sync works|Actions-and-CREATE-PROMPT]]) — but that channel now exists where it didn't, and that should be a choice you made knowingly.
 
 **3. It needs maintaining.** A hosted page you stop regenerating is a stale page with a URL. That travels further and gets trusted more than a stale file on a disk.
 

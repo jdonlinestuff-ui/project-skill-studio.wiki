@@ -9,7 +9,7 @@ Every skill the studio writes follows one skeleton ([`references/generated-skill
 | **Session loop** | open by reading `SESSION_STATE.md` and resuming the stated next step, no preamble; close by logging a decision and updating the state file and tracker |
 | **Tool constraints** | your project's discovered connector quirks, phrased defensively |
 | **Canon-first workflow** | the six-step sequence, verbatim — [[Canon-first workflow|Canon-first-workflow]] |
-| **Work loop & MCP use** | the loop and the tool rule, with *this* skill's VERIFY checks named explicitly |
+| **Work loop & MCP use** | the loop and the tool rule ([[the work loop|Work-loop-and-tools]]), with *this* skill's VERIFY checks named explicitly |
 | **Tunable vs locked** | what it may change, what it may only report on, and whether it fixes or reports when a gate fails |
 | **Working rules** | from [[Working rules|Working-rules]], trimmed to the class |
 | **Procedures** | the skill's actual loops, as numbered step sequences |

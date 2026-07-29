@@ -25,14 +25,9 @@ Every tier names the others and states the rule. Superseded content carries a su
 
 Detail: [`references/memory-tiers.md`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/memory-tiers.md).
 
-## Issues vs defects
+## Issues, defects and refs
 
-* An **issue** is a condition. *"The build was never synced to canon."*
-* A **defect** is a numbered, reproducible ticket against a stated version. *"#183 — notes disappear on Crisis, v0.20."*
-
-Defects live in the Defect & Task Register with `foundIn` / `fixedIn` versions and an `externalRef` for tickets held elsewhere. A defect found in a version **later** than the evidence baseline is proof the baseline has moved.
-
-Refs follow one programme-wide prefix registry: `M B R I D AP PG S Q E T F P`. Two real collisions are documented rather than silently resolved — `P` is also used for build phases by projects that numbered phases before a portfolio view existed, and `E` covers both registered enhancements and backlog epics. → [[Defects, issues and refs|Defects-and-refs]]
+Conditions versus numbered tickets, the Defect & Task Register, and the one programme-wide ref-prefix registry all live on one page → [[Defects, issues and refs|Defects-and-refs]].
 
 ## The evidence baseline
 

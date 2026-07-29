@@ -20,7 +20,7 @@ Thirteen rules baked into every generated skill rather than filed in a document 
 
 9. **Source-sync invariant.** Canon is authoritative only if the work actually landed there. Work done in another surface can leave canon several versions stale while looking current. Verify a version against the artefacts themselves, and treat an unsynced source as an issue to raise — not a detail to absorb.
 
-10. **Evidence baseline.** Every tracker records the version its marks came from alongside the version now shipping. When they differ, passing marks are provisional and the dashboard says so. Re-deriving needs real evidence; nothing advances on the assumption that a newer version probably fixed it.
+10. **Evidence baseline.** Every tracker records the version its marks came from alongside the version now shipping; when they differ, passing marks go provisional and the dashboard says so. → [[Trackers and canon|Trackers-and-canon]]
 
 11. **Research live.** Platform and framework facts for a new target get verified by live search at decision time, never from memory.
 

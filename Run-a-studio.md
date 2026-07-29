@@ -50,7 +50,7 @@ Reuse comes before writing: installed plugin and public skills get checked first
 
 Every skill gets the same spine — canon block and its never-invent rule, a session loop, your project's tool quirks phrased defensively, the working rules, decision gates on anything you control, and the canon-first sequence for generation requests.
 
-Plus the work loop `DRAFT → VERIFY → PROOF → REVISE → REGISTER`, the MCP-first rule, and an explicit line between what it may change and what it may only report on.
+Plus the work loop `DRAFT → VERIFY → PROOF → REVISE → REGISTER` ([[what each stage means|Work-loop-and-tools]]), the MCP-first rule, and an explicit line between what it may change and what it may only report on.
 
 A skill missing any of the five checklist points **fails creation review** and the tracker raises it. → [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]]
 

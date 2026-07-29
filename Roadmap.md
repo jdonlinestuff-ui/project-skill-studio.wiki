@@ -30,7 +30,7 @@ That line matters more than it sounds. A roadmap of guesses reads as commitment,
 
 **Export beyond the page.** Email, spreadsheet, one-click CSV. Named explicitly as deferred rather than silently built: CREATE PROMPT's plain-text output already pastes into either, and a real integration is its own decision needing its own connector.
 
-**Cowork live artifacts.** Checked live before being written up, and the finding was that "build it in Cowork so it can be embedded on a website" isn't achievable as stated — a Cowork artifact is desktop-only, org-share-only, and not web-embeddable. A genuine one has to be built inside a Cowork session with its connectors named up front, which can't be produced by authoring a static file outside it. The regular-artifact path is the default until someone specifically wants connector-refresh in exchange for the embed. [[Hosting and privacy|Hosting-and-privacy]]
+**Cowork live artifacts.** Desktop-only, org-share-only, and not web-embeddable, so the regular-artifact path stays the default. The full finding, and why "build it in Cowork so I can embed it" doesn't hold: [[Hosting and privacy|Hosting-and-privacy]].
 
 **Plugin packaging for teams.** Intake asks sole owner or team, and notes plugin packaging as a later consideration for teams. `.skill` files are what ships today.
 
@@ -43,9 +43,9 @@ That line matters more than it sounds. A roadmap of guesses reads as commitment,
 Named so they aren't added by accident rather than by decision:
 
 * **Capacity, velocity and burndown**, and a dedicated Sprint view. Feedback rows take a free-text `timeline` and can hold `Sprint 14`, which covers lightweight planning. Anything more is a different section and its own decision, not a quiet extension.
-* **A vote tally on feedback.** A running count invites gaming and implies a rigour the page can't back, since it never verifies who touched it. One status, set once by a person.
+* **A vote tally on feedback.** One status per row, set once by a person — no running count. Why: [[Actions & Prompt Builder|Actions-and-CREATE-PROMPT]].
 * **A second renderer** of any kind — mockup generator, parallel shell, SVG approximation. One was retired for drifting from the build it claimed to depict.
-* **Automatic staleness cascade.** Retired in v1.9.0 along with `depends_on`. A decision names what it invalidates and affected rows are re-marked by someone who looked at them.
+* **Automatic staleness cascade.** Retired in v1.9.0 with `depends_on`; a decision names what it invalidates and rows are re-marked by someone who looked. → [[Maintaining a studio|Maintaining-a-studio]].
 * **Sizing folded into `priority`**, and the interest mark doubling as a sprint commitment. Two different decisions, often by different people, kept in separate fields.
 
 ---
@@ -55,8 +55,7 @@ Named so they aren't added by accident rather than by decision:
 Documented conventions rather than migrations, because a migration here would break refs already cited in changelogs and decision entries:
 
 * **`TRACKER_SOURCE` vs `DASHBOARD_SOURCE`.** The spec names the first, the upstream skill body named the second. The reference defines `TRACKER_SOURCE` and aliases the other, so either works — pick one per project.
-* **Ref prefix `P`** means portfolio projects, and also build phases in projects that numbered phases before a portfolio view existed.
-* **Ref prefix `E`** covers registered enhancements and backlog epics both.
+* **Ref-prefix collisions (`P`, `E`).** Carried with a stated convention rather than a renumber that would break refs already cited. The full registry and both collisions: [[Defects, issues and refs|Defects-and-refs]].
 
 ---
 

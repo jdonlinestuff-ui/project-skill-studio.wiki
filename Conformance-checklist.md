@@ -11,7 +11,7 @@ Authority: [`DASHBOARD_SPEC.md`](https://github.com/jdonlinestuff-ui/project-ski
 * The header stamp shows fetch time plus `generatedAt` and revision; over 7 days adds `~ STALE`
 * Title, source label, check names and currency come from `meta`, not from the HTML
 * ↻ REFRESH DATA re-fetches live and re-renders with no page reload
-* `evidenceBaseline`, `subjectVersion` and `baselinedAt` all present. A tracker whose subject is itself sets baseline and subject **equal** rather than omitting them
+* `evidenceBaseline`, `subjectVersion` and `baselinedAt` all present ([[what the baseline is|Trackers-and-canon]]). A tracker whose subject is itself sets baseline and subject **equal** rather than omitting them
 * With baseline ≠ subject: the `~ PROVISIONAL` banner renders, the stamp carries the chip, and every `pass` degrades to the pending tint with a `*`
 * The degrade rule leaves `pending`, `blocked`, `fail` and `na` untouched, and advances nothing
 

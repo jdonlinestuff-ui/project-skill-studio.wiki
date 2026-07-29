@@ -30,4 +30,4 @@ No connected tool for a needed capability? The connector registry gets searched 
 
 ## The install boundary
 
-Claude cannot install a skill into your account. A `REINSTALL` status means **re-present the packaged file so the owner can save it** — not a state Claude can clear itself, and never something it marks installed on your behalf.
+REGISTER stops at the packaged file: Claude cannot install a skill into your account, so a `REINSTALL` status means re-present it for you to save. → [[Install]]

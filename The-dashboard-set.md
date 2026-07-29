@@ -28,7 +28,7 @@ Every surface carries the action trio, **CREATE PROMPT**, and the scheme switche
 
 **Freshness is visible.** The stamp shows both fetch time and the tracker's own `generatedAt`. Over 7 days adds `~ STALE`; over 30 escalates to a banner. A snapshot says `SNAPSHOT` in words.
 
-**An evidence baseline, so freshness can't lie.** `meta.evidenceBaseline` records the version the marks came from; `meta.subjectVersion` the version now shipping. When they differ, every `pass` degrades to pending with a `*` and a `~ PROVISIONAL` banner says why. A tracker rewritten this morning about a three-version-old build is fresh by date and wrong in fact.
+**An evidence baseline, so freshness can't lie.** When the version the marks came from and the version now shipping disagree, every `pass` degrades to `~ PROVISIONAL` rather than reading green on a stale build. How it works: [[Trackers and canon|Trackers-and-canon]].
 
 **Print is a real output.** Controls hidden, legible in greyscale.
 

@@ -22,7 +22,7 @@ Numbered tickets get a home in the tracker, instead of living in whatever tool t
 | `foundIn` / `fixedIn` | versions |
 | `note` | evidence |
 
-`foundIn` interlocks with the evidence baseline: a defect found in a version **later** than `evidenceBaseline` is proof the baseline has moved. And a `✓ FIXED` row degrades like any other claim of success when baseline and shipping version disagree.
+`foundIn` interlocks with the [[evidence baseline|Trackers-and-canon]]: a defect found in a version **later** than `evidenceBaseline` is proof the baseline has moved. And a `✓ FIXED` row degrades like any other claim of success when baseline and shipping version disagree.
 
 This register and the [[Facilitator dashboard|Dashboard-Facilitator]] shipped together on purpose. **A numbered ticket nobody can see during the session it affects may as well not exist.**
 

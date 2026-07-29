@@ -17,7 +17,7 @@ Every dashboard the studio emits conforms to it. **This wiki summarises it; wher
 | [`dashboard-reference.html`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/dashboard-reference.html) | single-line tracker — the [[Skill builder|Dashboard-Skill-builder]] shell |
 | [`facilitator-hub-reference.html`](https://github.com/jdonlinestuff-ui/project-skill-studio/blob/main/references/facilitator-hub-reference.html) | pooled surfaces — [[Facilitator|Dashboard-Facilitator]] and [[Resources|Dashboard-Resources]] |
 
-Copy the file, point `TRACKER_SOURCE` at your JSON, replace the `EMBEDDED` seed. Faster and far more accurate than building from spec text. → [[Build a dashboard|Build-a-dashboard]]
+Copy the file, point `TRACKER_SOURCE` at your JSON, replace the `EMBEDDED` seed. → [[Build a dashboard|Build-a-dashboard]]
 
 ## The rest
 
