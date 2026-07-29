@@ -25,6 +25,23 @@ No. That's the exact failure the discipline exists to prevent. Fix the tracker J
 **I have two copies of the same tracker file.**
 That gets raised as an issue before anything is written, not resolved quietly. Delete or retire one, then re-run.
 
+## When the interview or the roster goes sideways
+
+**It started writing skills without interviewing me.**
+Something didn't load. A working install answers a run with the **interview** — short questions about your project. If it dives straight into authoring, check that both the skill and Anthropic's skill-creator installed. → [[Install]]
+
+**The proposed roster has skills I don't want.**
+Cut them at the approval step — the roster is a table you approve *before* anything is written, and cutting there is cheaper than cutting later. → [[Skill roster and classes|Skill-roster-and-classes]]
+
+**It's asking me to name a platform I haven't built yet.**
+Name only the lines that are real **today**. An aspirational line becomes a skill nobody needed and a tracker nobody updates; it belongs in the backlog behind a decision gate instead. → [[What the interview asks|Intake-questions]]
+
+**It couldn't find my canon, or it assumed a value I didn't confirm.**
+"Nowhere yet, create it" is a valid answer for canon location. And unconfirmed values don't harden into fact — they become open questions with a Q id and a flagged interim assumption, never a silent guess. → [[Canon-first workflow|Canon-first-workflow]]
+
+**It didn't pick up the tracker I already have.**
+An existing tracker is adopted, not duplicated — but two copies of one tracker name get raised as an issue before anything is written. Point it at the real one and re-run. → [[Trackers and canon|Trackers-and-canon]]
+
 ## Things people ask for
 
 **A vote count on feedback rows?**
