@@ -50,4 +50,4 @@ That's how you tell empty from missing, and it's why one shell serves a module t
 
 ## Then check it
 
-[[Conformance checklist|Conformance-checklist]] before you ship it. [[Design rules|Design-rules]] for the tokens and type.
+[[Design rules & conformance|Conformance-checklist]] — the tokens, the type, and the gate to run before you ship it.

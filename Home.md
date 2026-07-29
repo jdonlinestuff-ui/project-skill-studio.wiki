@@ -38,7 +38,7 @@ Number wrong? Fix the tracker and re-generate. Nobody edits the page to correct 
 [[The dashboard set|The-dashboard-set]] · [[Skill builder|Dashboard-Skill-builder]] · [[Facilitator|Dashboard-Facilitator]] · [[Resources|Dashboard-Resources]] · [[Actions and CREATE PROMPT|Actions-and-CREATE-PROMPT]] · [[Samples]] · [[Hosting and privacy|Hosting-and-privacy]]
 
 **Building and maintaining**
-[[Build a dashboard|Build-a-dashboard]] · [[Design rules|Design-rules]] · [[Conformance checklist|Conformance-checklist]] · [[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]] · [[Maintaining a studio|Maintaining-a-studio]]
+[[Build a dashboard|Build-a-dashboard]] · [[Design rules & conformance|Conformance-checklist]] · [[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]] · [[Maintaining a studio|Maintaining-a-studio]]
 
 **Reference**
 [[Reference files|Reference-files]] · [[Glossary]] · [[FAQ]] · [[What's new|Whats-new]] · [[Roadmap]] · [[Contributing]]

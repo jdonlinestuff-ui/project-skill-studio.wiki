@@ -66,12 +66,8 @@ Then the hosting question, one surface at a time. → [[The dashboard set|The-da
 
 ---
 
-## A real run, condensed
+## What a run produces, concretely
 
-1. *"Run project skill studio on my board-game studio — physical deck plus a Teams companion app."*
-2. **Interview:** canon lives in a Drive folder; `card_data.py` is the single source for card content; two active lines (print, Teams app); the live operation is a facilitated workshop.
-3. **Roster proposed:** `bg-canon`, `bg-tracker`, `bg-print`, `bg-teams-app`, `bg-workshop`, `bg-qa`. You cut one, approve the rest.
-4. **Scaffolding written:** `SESSION_STATE.md`, `DESIGN_TRACKER.json`, `ONLINE_DEV_TRACKER.json`, decision log.
-5. **Six `.skill` files presented.** You tap Save on each.
-6. **Three dashboards built.** You take Resources hosted, keep the other two as files. Logged as a decision.
-7. **Next session** opens with *"what is my next step"* and picks up from the state file.
+For a board-game studio — physical deck plus a Teams app, canon in a Drive folder, `card_data.py` the single source, a facilitated workshop as the live operation — the approved roster is `bg-canon`, `bg-tracker`, `bg-print`, `bg-teams-app`, `bg-workshop`, `bg-qa`: six `.skill` files, alongside `SESSION_STATE.md`, `DESIGN_TRACKER.json`, `ONLINE_DEV_TRACKER.json` and a decision log at the canon root.
+
+The flow on one screen: [[Quickstart]]. What one of those skills actually looks like when emitted: [[Sample generated skill|Sample-generated-skill]].

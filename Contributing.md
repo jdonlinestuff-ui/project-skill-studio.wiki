@@ -21,14 +21,12 @@ Prose that restates an authority is a copy, and a copy will drift. Find the file
 
 ## The rules this repo applies to itself
 
-The same ones it bakes into generated skills. A change that breaks one gets rejected on that basis alone.
+The same [[Working rules|Working-rules]] it bakes into generated skills — a change that breaks one is rejected on that basis alone. The ones that bite hardest here, with the repo history behind them:
 
-* **Verify by running, not by reading.** Several bugs in this repo's history were invisible in the diff and obvious on execution: a function defined and never called, a string replace whose anchor had moved, a partial payload that crashed on `undefined.length`. Open the file, exercise the path.
-* **Surgical changes.** Re-author the one section or module, don't rebuild the file.
-* **Name what you found rather than quietly fixing it.** The changelog carries "found while implementing, not part of the ask" entries for exactly this. A silent fix in a diff nobody reads is a fact nobody learns.
-* **Carry known inconsistencies instead of hiding them.** Two constant names for one source, two meanings for one ref prefix — documented with a stated convention beats a migration that breaks refs already cited in changelogs.
-* **Evidence beside every claim.** In a changelog too: "checked live before writing anything", "verified by building an instance with three projects derived and a fourth recorded".
-* **Reversals are allowed, and get explained.** v1.11.0 reversed v1.10.0's read-only rule and says why in full. A repo that can't reverse itself accumulates rules nobody believes.
+* **Verify by running, not reading.** Bugs invisible in the diff and obvious on execution: a function defined and never called, a string replace whose anchor had moved, a partial payload that crashed on `undefined.length`. Open the file, exercise the path.
+* **Name what you found rather than quietly fixing it** — the changelog carries "found while implementing, not part of the ask" entries for exactly this.
+* **Carry known inconsistencies with a stated convention** rather than a migration that breaks refs already cited in changelogs.
+* **Reversals are allowed, and get explained** — v1.11.0 reversed v1.10.0's read-only rule and said why in full.
 
 ## Changing the dashboard spec
 
