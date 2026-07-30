@@ -14,10 +14,10 @@ Project Skill Studio captures that knowledge **once**, as installed skills and t
 
 ## The manual
 
-- **[[Quick start|Quickstart]]** — from zero to a working studio in a few steps.
-- **[[Using the main functions|Main-functions]]** — run a studio, resume, add a skill, refresh a dashboard, close out.
-- **[[Skills & dashboards|Skills]]** — what a studio is made of, and what each part is for.
-- **[[Manage your project studio|Your-project-studio]]** - convert itself into an simple project managment tool
+- **[[Quick start|Quickstart]]** : From zero to a working studio in a few steps.
+  - **[[Using the main functions|Main-functions]]** : Run a studio, resume, add a skill, refresh a dashboard, close out.
+  - **[[Skills & dashboards|Skills]]** : Enderstand what each part is for.
+- **[[Manage your project studio|Your-project-studio]]** : Convert itself into an simple project managment tool.
 
 ## What one run leaves you with
 
