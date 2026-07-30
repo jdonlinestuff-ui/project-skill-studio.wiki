@@ -41,7 +41,7 @@ Your **[[Skills & dashboards|Skills]]**
 Converting all this into your mini **Project Management Styudio**
 - **Add** more trackers i.e. sub-project you want to track seperately. 
 - **Facilitator** & **Resources** becomes your visual tracker and coordination of all your projects sugestions, ideas, even other non-developement actions i.e. budgetall of this 
-- **One Prompt** that consolidate your instructions to Claude to close blockers or start with next priority items, into a single prompt to execute (ideally hand to Claud Dispatcher) 
+- **One Prompt** - Consolidate your instructions, close blockers, start next priority, etc, into a single prompt to execute (ideally hand to Claud Dispatcher) 
 
 ### Dependancy 
 - Anthropic's **skill-creator** (authors and packages the skills) and **task-orchestrator** (a standing dependency of every generated skill).
