@@ -25,7 +25,7 @@ Your **[[Skills & dashboards|Skills]]**
 - A **skill suite** managed as installable `.skill` files
   - **Your own actions** as **repeatable skills** 
   - **Memories** and  **Visual Identiy** to keep this and your next project consistent
-  - **studio-ops** to maintain, add, upddate & your `.skill` 
+  - **studio-ops** to maintain, add, upddate your `.skill` 
   - *task orchastrator* to help optimise your token usage
 
 - **Memory that survives** as `SESSION_STATE.md`
