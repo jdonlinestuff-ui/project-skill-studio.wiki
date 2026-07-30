@@ -19,10 +19,21 @@ Project Skill Studio captures that knowledge **once**, as installed skills and t
   - **[[Skills & dashboards|Skills]]** : Enderstand what each part is for.
 - **[[Manage your project studio|Your-project-studio]]** : Convert itself into an simple project managment tool.
 
-## What one run leaves you with
+## What the 1st run leaves you with
+Your **[[Skills & dashboards|Skills]]**
+- A **skill suite** managed as installable `.skill` files
+  - **Your own actions** as **repeatable skills** 
+  - **Memories** and  **Visual Identiy** to keep this and your next project consistent
+  - **studio-ops** to maintain, add, upddate & your `.skill` 
+  - *task orchastrator* to help optimise your token usage
 
-- A **skill suite** — one canon skill, one build skill per active delivery line, plus studio-ops skills — as installable `.skill` files.
-- **Memory that survives** — `SESSION_STATE.md`, one tracker per line, and a decision log, so sessions resume instead of restarting.
-- **Three dashboards** — one for building, one for running a live session, one for orienting someone new — all reading the same trackers.
+- **Memory that survives** as `SESSION_STATE.md`
+  - **Tracker(s)** to help you remember every thing on your whishlist  
+  - **Decision(s)** Claude is waiting on your to resolve 
+
+- **Three dashboards** 
+  - **SKills** what is the yse if you forget aboutr them
+  - **Facilitator** coordinate and plan all your projects next steps from a **single pane of glass**  
+  - **Resources** your mini people /  task tracker.
 
 Requires Anthropic's **skill-creator** (authors and packages the skills) and **task-orchestrator** (a standing dependency of every generated skill).
