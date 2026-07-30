@@ -1,51 +1,23 @@
-![project-skill-studio](screenshots/hero.png)
+# Project Skill Studio
 
-# project-skill-studio
+Turn any project into a **skill studio** — a small suite of project-specific Claude skills plus a tracking discipline, so work on the project stays repeatable, canon-compliant, and resumable across sessions and across different Claude instances.
 
-You work out how a project should run — where the real files live, what must never change silently, what "done" means for each line. Then the session ends, and that knowledge lives in a transcript nobody will read again. Next project, you start over.
+## Why it exists
 
-This turns that into skills. It interviews the project, designs the roster it actually needs, writes and packages the skills, and installs the tracking that keeps them honest six sessions later.
+Every project builds up its own working knowledge: where the real files live, what must never change silently, what "done" means for each part. Normally that lives in one person's head or a chat transcript and is gone by the next session — so each time, Claude relearns the project from scratch.
 
-It came out of a real studio — a card-game project that grew past 20 skills across three classes. What's encoded here is the pattern, not that project.
+Project Skill Studio captures that knowledge **once**, as installed skills and trackers, so Claude picks your project up the same way every time. One run interviews the project, designs the skills it actually needs, writes and packages them, and installs the tracking — a state file, per-line trackers, a decision log, and three dashboards — that keeps everything honest over time.
 
-## Start here
+## The manual
 
-**[[How it works|How-it-works]]** — four pictures, almost no prose. Read this one.
-**[[Is this for me?|Is-this-for-me]]** — the fit test, and what a run needs from your setup.
-**[[Quickstart]]** — the whole thing on one screen.
-**[[Install]]** — two minutes, and one thing Claude can't do for you.
+- **[[Quick start|Quickstart]]** — from zero to a working studio in a few steps.
+- **[[Using the main functions|Main-functions]]** — run a studio, resume, add a skill, refresh a dashboard, close out.
+- **[[Skills & dashboards|Skills]]** — what a studio is made of, and what each part is for.
 
-## What one run leaves behind
+## What one run leaves you with
 
-| | |
-|---|---|
-| **A skill roster** | One canon skill, one per active delivery line, plus ops. Packaged as `.skill` files with Save buttons. |
-| **Memory that survives** | `SESSION_STATE.md`, one tracker JSON per line, a decision log. Sessions resume instead of restarting. |
-| **Three dashboards** | One for building, one for running the room, one for orienting someone new. All reading the same trackers. |
-| **A question, asked once** | Hosted, or files? Files are the default. Your answer gets logged and nobody asks again. |
+- A **skill suite** — one canon skill, one build skill per active delivery line, plus studio-ops skills — as installable `.skill` files.
+- **Memory that survives** — `SESSION_STATE.md`, one tracker per line, and a decision log, so sessions resume instead of restarting.
+- **Three dashboards** — one for building, one for running a live session, one for orienting someone new — all reading the same trackers.
 
-## The rule everything else hangs off
-
-**A dashboard is a view over a tracker, never a copy of it.**
-
-Number wrong? Fix the tracker and re-generate. Nobody edits the page to correct a fact — that's the drift this whole discipline exists to stop. And every status carries the evidence it came from, or it reads pending. No note, no claim.
-
-## The rest
-
-**Run & maintain a studio**
-[[Run a studio|Run-a-studio]] · [[What the interview asks|Intake-questions]] · [[Maintaining a studio|Maintaining-a-studio]]
-
-**The dashboards**
-[[The dashboard set|The-dashboard-set]] · [[Skill builder|Dashboard-Skill-builder]] · [[Facilitator|Dashboard-Facilitator]] · [[Resources|Dashboard-Resources]] · [[Samples]] · [[Actions & Prompt Builder|Actions-and-CREATE-PROMPT]] · [[Hosting and privacy|Hosting-and-privacy]]
-
-**Building dashboards**
-[[Build a dashboard|Build-a-dashboard]] · [[Design rules & conformance|Conformance-checklist]]
-
-**The skills it writes**
-[[Skill roster and classes|Skill-roster-and-classes]] · [[Anatomy of a generated skill|Anatomy-of-a-generated-skill]] · [[Sample generated skill|Sample-generated-skill]] · [[The work loop and tools|Work-loop-and-tools]] · [[Working rules|Working-rules]] · [[Canon-first workflow|Canon-first-workflow]]
-
-**Tracking**
-[[Trackers and canon|Trackers-and-canon]] · [[Defects, issues and refs|Defects-and-refs]] · [[Decision log format|Decision-log-format]]
-
-**Reference**
-[[Reference files|Reference-files]] · [[Glossary]] · [[FAQ]] · [[What's new|Whats-new]] · [[Roadmap]] · [[Contributing]]
+Requires Anthropic's **skill-creator** (authors and packages the skills) and **task-orchestrator** (a standing dependency of every generated skill).
