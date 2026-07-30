@@ -37,7 +37,7 @@ Your **[[Skills & dashboards|Skills]]**
   - **Facilitator** coordinate and plan all your projects next steps from a **single pane of glass**  
   - **Resources** your mini people /  task tracker.
 
-## What the Secon run leaves you with
+## What the Second run leaves you with
 Start using it as your Project Management tool
 - Adding and manageing sub-project you want to track seperately 
 - USe the **Facilitator** & **Resources** to plan and action sprints, record updates, ideas, even budjet and other non-developemtn actions to track
