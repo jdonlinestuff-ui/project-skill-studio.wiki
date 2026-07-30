@@ -19,7 +19,8 @@ Project Skill Studio captures that knowledge **once**, as installed skills and t
   - **[[Skills & dashboards|Skills]]** : Enderstand what each part is for.
 - **[[Manage your project studio|Your-project-studio]]** : Convert itself into an simple project managment tool.
 
-## What the 1st run leaves you with
+
+## What the first run leaves you with
 Your **[[Skills & dashboards|Skills]]**
 - A **skill suite** managed as installable `.skill` files
   - **Your own actions** as **repeatable skills** 
@@ -36,4 +37,11 @@ Your **[[Skills & dashboards|Skills]]**
   - **Facilitator** coordinate and plan all your projects next steps from a **single pane of glass**  
   - **Resources** your mini people /  task tracker.
 
-Requires Anthropic's **skill-creator** (authors and packages the skills) and **task-orchestrator** (a standing dependency of every generated skill).
+## What the Secon run leaves you with
+Start using it as your Project Management tool
+- Adding and manageing sub-project you want to track seperately 
+- USe the **Facilitator** & **Resources** to plan and action sprints, record updates, ideas, even budjet and other non-developemtn actions to track
+- Consolidate all of this into a single prompt to execute (ideally hand to Claud Dispatcher) 
+
+### Dependancy 
+- Anthropic's **skill-creator** (authors and packages the skills) and **task-orchestrator** (a standing dependency of every generated skill).
