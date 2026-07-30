@@ -30,7 +30,7 @@ Your **[[Skills & dashboards|Skills]]**
 
 - **Memory that survives** as `SESSION_STATE.md`
   - **Tracker(s)** : help you remember every thing on your whishlist  
-  - **Decision(s)** : remind you to resolbe blockers and questions holding up your build
+  - **Decision(s)** : remind you to resolve blockers and questions holding up your build
 
 - **Starter dashboards** 
   - **SKills** : What is the use of skills if you forget about them
