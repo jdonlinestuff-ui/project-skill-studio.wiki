@@ -25,3 +25,15 @@ All three are views over the same trackers — nothing is typed twice, and none 
 | **Resources** | someone joins, or you come back after a break | programmes and people |
 
 Every status carries the evidence it came from, or it reads **pending** — no note, no claim. That discipline is the whole point: a dashboard you can still trust six sessions later.
+
+## What they look like
+
+*(Sample data — a fictional "Acme Notes" project.)*
+
+**Skill builder** — the single-line tracker: build state, six per-module checks, and the evidence behind each mark.
+
+![Skill builder dashboard](screenshots/skill-builder.png)
+
+**Facilitator** — decisions, issues and next actions pooled across every tracker, each stated as ISSUE · PROBLEM · ASK.
+
+![Facilitator hub](screenshots/facilitator.png)
