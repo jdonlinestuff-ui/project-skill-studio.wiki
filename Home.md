@@ -30,7 +30,7 @@ Your **[[Skills & dashboards|Skills]]**
 
 - **Memory that survives** as `SESSION_STATE.md`
   - **Tracker(s)** to help you remember every thing on your whishlist  
-  - **Decision(s)** Claude is waiting on your to resolve 
+  - **Decision(s)** to resolbe blockers and questions Claude is waiting on you to resolve
 
 - **Three dashboards** 
   - **SKills** what is the yse if you forget aboutr them
