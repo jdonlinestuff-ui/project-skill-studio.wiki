@@ -29,19 +29,19 @@ Your **[[Skills & dashboards|Skills]]**
   - *task orchastrator* to help optimise your token usage
 
 - **Memory that survives** as `SESSION_STATE.md`
-  - **Tracker(s)** to help you remember every thing on your whishlist  
-  - **Decision(s)** to resolbe blockers and questions Claude is waiting on you to resolve
+  - **Tracker(s)** : help you remember every thing on your whishlist  
+  - **Decision(s)** : remind you to resolbe blockers and questions holding up your build
 
-- **Three dashboards** 
-  - **SKills** what is the yse if you forget aboutr them
-  - **Facilitator** coordinate and plan all your projects next steps from a **single pane of glass**  
-  - **Resources** your mini people /  task tracker.
+- **Starter dashboards** 
+  - **SKills** : What is the use of skills if you forget about them
+  - **Facilitator** : Coordinate and plan across **all** your projects from a **single pane of glass**  
+  - **Resources** : Your mini people & reource manager.
 
 ## What the Second run leaves you with
-Start using it as your Project Management tool
-- Adding and manageing sub-project you want to track seperately 
-- USe the **Facilitator** & **Resources** to plan and action sprints, record updates, ideas, even budjet and other non-developemtn actions to track
-- Consolidate all of this into a single prompt to execute (ideally hand to Claud Dispatcher) 
+Converting all this into your mini **Project Management Styudio**
+- **Add** more trackers i.e. sub-project you want to track seperately. 
+- **Facilitator** & **Resources** becomes your visual tracker and coordination of all your projects sugestions, ideas, even other non-developement actions i.e. budgetall of this 
+- **One Prompt** that consolidate your instructions to Claude to close blockers or start with next priority items, into a single prompt to execute (ideally hand to Claud Dispatcher) 
 
 ### Dependancy 
 - Anthropic's **skill-creator** (authors and packages the skills) and **task-orchestrator** (a standing dependency of every generated skill).
