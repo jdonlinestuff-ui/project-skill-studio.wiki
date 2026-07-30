@@ -33,7 +33,7 @@ Your **[[Skills & dashboards|Skills]]**
   - **Decision(s)** : remind you to resolve blockers and questions holding up your build
 
 - **Starter dashboards** 
-  - **SKills** : What is the use of skills if you forget about them
+  - **Skills** : What is the use of skills if you forget about them
   - **Facilitator** : Coordinate and plan across **all** your projects from a **single pane of glass**  
   - **Resources** : Your mini people & reource manager.
 
