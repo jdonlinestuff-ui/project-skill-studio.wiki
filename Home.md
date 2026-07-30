@@ -3,7 +3,7 @@
 Turn any project into a repeatable **Skills Studio** and turn itself into your project **Management Studio**.
 
 ## Why 
-You spend time telling Claude exactly what to do, tweak, adjust, modify untill it is just right for you... Then you open a new project and repeat yourself.  That is how my side **Project --> Skill ==> Management** came into existance. 
+You spend time telling Claude exactly what to do, tweak, adjust, modify untill it is just right for you... Then you open a new project and repeat yourself.  That is how **Project --> Skill ==> Management** came into existence. 
 
 I asked why not convert all that into a small suite of project-specific skills plus a tracking discipline, so every project me or my team build is repeatable, canon-compliant, and resumable across sessions and across different Claude instances.
 
