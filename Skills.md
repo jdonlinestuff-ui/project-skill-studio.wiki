@@ -37,3 +37,9 @@ Every status carries the evidence it came from, or it reads **pending** — no n
 **Facilitator** — decisions, issues and next actions pooled across every tracker, each stated as ISSUE · PROBLEM · ASK.
 
 ![Facilitator hub](screenshots/facilitator.png)
+
+**Resources** — who's allocated to which line, and how many open tasks each carries, summed live from the trackers.
+
+![Resources dashboard](screenshots/resources.png)
+
+Running the board *is* your project management — see [[Your project studio|Your-project-studio]].
